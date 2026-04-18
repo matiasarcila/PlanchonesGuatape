@@ -1,0 +1,66 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body { font-family: Arial, sans-serif; background: #f4f4f4; }
+
+
+header { background: black; padding: 15px; text-align: center; }
+header a { color: white; margin: 0 12px; text-decoration: none; font-weight: bold; }
+header a:hover { color: cyan; }
+
+
+#inicio {
+    background: url("https://dynamic-media.tacdn.com/media/photo-o/2e/fb/99/da/caption.jpg?w=1400&h=1000&s=1") no-repeat center / cover;
+    height: 90vh; color: white;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    text-align: center; position: relative;
+}
+#inicio::before { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,0.38); }
+#inicio h1, #inicio p { position: relative; z-index: 1; }
+#inicio h1 { font-size: 50px; margin-bottom: 10px; }
+#inicio p  { font-size: 18px; }
+
+/* PLANES */
+h2.section-title { text-align: center; margin: 30px 0 10px; }
+.planes { display: flex; justify-content: center; gap: 20px; padding: 30px; flex-wrap: wrap; }
+.card { width: 250px; border: 1px solid #ccc; border-radius: 10px; overflow: hidden; background: white; text-align: center; }
+.card img { width: 100%; height: 160px; object-fit: cover; display: block; }
+.card p { padding: 5px 10px; }
+.precio { font-size: 20px; font-weight: bold; color: green; }
+
+/* BOTONES */
+button { margin-bottom: 10px; padding: 10px 20px; background: black; color: white; border: none; cursor: pointer; border-radius: 4px; }
+button:hover { background: #444; }
+
+/* CONTACTO */
+#contacto { background: #111; color: white; text-align: center; padding: 30px; }
+#contacto h2 { margin-bottom: 10px; }
+#contacto p  { margin: 5px 0; }
+
+/* FORMULARIOS */
+.form-wrapper { text-align: center; padding: 20px; }
+.form-wrapper h2 { margin: 30px 0 10px; }
+form { background: white; padding: 20px; margin: 20px auto; width: 320px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); text-align: left; }
+form label { display: block; margin: 12px 0 4px; font-weight: bold; font-size: 14px; }
+form input, form select { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 14px; }
+form button { margin-top: 16px; width: 100%; }
+
+/* RESULTADO CHECKING */
+.resultado { display: none; background: white; margin: 20px auto; width: 320px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.15); overflow: hidden; text-align: left; }
+.resultado-header { background: black; color: white; padding: 14px 20px; font-size: 16px; font-weight: bold; display: flex; align-items: center; gap: 10px; }
+.resultado-body { padding: 16px 20px; }
+.resultado-body .fila { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #eee; font-size: 14px; }
+.resultado-body .fila:last-child { border-bottom: none; }
+.resultado-body .fila span:first-child { color: #555; }
+.resultado-body .fila span:last-child  { font-weight: bold; }
+
+.estado-badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 13px; font-weight: bold; }
+.estado-confirmada { background: #d4edda; color: #155724; }
+.estado-pendiente  { background: #fff3cd; color: #856404; }
+.estado-cancelada  { background: #f8d7da; color: #721c24; }
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    #inicio h1 { font-size: 32px; }
+    .planes { flex-direction: column; align-items: center; }
+    form, .resultado { width: 90%; }
+}
