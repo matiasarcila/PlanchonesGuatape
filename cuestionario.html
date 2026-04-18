@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="formicon.jpg">
+    <link rel="stylesheet" href="styles.css">
+    <title>Reservar Planchón</title>
+</head>
+<body>
+
+<header>
+    <a href="index.html">Inicio</a>
+    <a href="cuestionario.html">Reservar</a>
+    <a href="checking.html">Mi Reserva</a>
+    <a href="index.html#contacto">Contacto</a>
+</header>
+
+<div class="form-wrapper">
+    <h2>Reserva tu Planchón</h2>
+
+    <form onsubmit="enviar(event)">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" placeholder="Ej: Juan Pérez" required>
+
+        <label for="documento">Número de documento (CC / CE)</label>
+        <input type="number" id="documento" placeholder="Ej: 1234567890" required>
+
+        <label for="fecha">Fecha del paseo</label>
+        <input type="date" id="fecha" required>
+
+        <label for="plan">Plan</label>
+        <select id="plan" required>
+            <option value="">Selecciona un plan</option>
+            <option>Plan Básico — $150.000 COP</option>
+            <option>Plan Fiesta — $300.000 COP</option>
+            <option>Plan Premium — $500.000 COP</option>
+        </select>
+
+        <button type="submit">Confirmar Reserva</button>
+    </form>
+</div>
+
+<script src="cuestionario.js"></script>
+
+</body>
+</html>

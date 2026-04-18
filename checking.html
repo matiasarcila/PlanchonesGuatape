@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="barco.png">
+    <link rel="stylesheet" href="styles.css">
+    <title>Mi Reserva — Planchones Guatapé</title>
+</head>
+<body>
+
+<header>
+    <a href="index.html">Inicio</a>
+    <a href="cuestionario.html">Reservar</a>
+    <a href="checking.html">Mi Reserva</a>
+    <a href="index.html#contacto">Contacto</a>
+</header>
+
+<div class="form-wrapper">
+    <h2>Consultar mi Reserva</h2>
+
+    <form onsubmit="buscarReserva(event)">
+        <label for="nombre-check">Nombre completo</label>
+        <input type="text" id="nombre-check" placeholder="Ej: Juan Pérez" required>
+
+        <label for="doc-check">Número de documento (CC / CE)</label>
+        <input type="number" id="doc-check" placeholder="Ej: 1234567890" required>
+
+        <button type="submit">Buscar Reserva</button>
+    </form>
+
+    <div class="resultado" id="resultado">
+        <div class="resultado-header">🚢 Reserva encontrada</div>
+        <div class="resultado-body">
+            <div class="fila"><span>Nombre</span>         <span id="res-nombre"></span></div>
+            <div class="fila"><span>Documento</span>      <span id="res-documento"></span></div>
+            <div class="fila"><span>Plan</span>           <span id="res-plan"></span></div>
+            <div class="fila"><span>Fecha</span>          <span id="res-fecha"></span></div>
+            <div class="fila"><span>Hora de salida</span> <span id="res-hora"></span></div>
+            <div class="fila"><span>Muelle</span>         <span id="res-muelle"></span></div>
+            <div class="fila"><span>Personas</span>       <span id="res-personas"></span></div>
+            <div class="fila"><span>Estado</span>         <span id="res-estado"></span></div>
+        </div>
+    </div>
+</div>
+
+<script src="checking.js"></script>
+
+</body>
+</html>
