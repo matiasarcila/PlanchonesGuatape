@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font: size 16px;
+}
+
+
+header{
+    background: pink;
+    color: aliceblue;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+h1{
+    margin: 0;
+    padding: 20px;
+}
+
+
+nav ul{
+    list-style: none;
+    display: flex;
+}
+
+
+nav li{
+    margin-left: 20px;
+}
+
+
+a{
+    color: azure;
+}
+
+
+p{
+    margin: 10px;
+    padding: 10px 10px;
+}
